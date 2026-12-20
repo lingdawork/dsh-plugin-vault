@@ -18,7 +18,7 @@ This project authorizes DSH Plugin (https://dsh-plugin.org/) to list this reposi
 
 > 安装包：`@lingda-ai/dsh-plugin-vault`
 > 发版归属：本仓是 npm 上 `@lingda-ai/dsh-plugin-vault` 的归属仓库，也是本包的源码主仓；开发、Issue 与 PR、发版都在本仓进行（2026-12-18 起，合仓仅保留元包与旧快照）。
-> 国内镜像：[Gitee](https://gitee.com/linzhengtong/dsh-plugin-vault)（访问更快，内容与主干同源）
+> 国内镜像：[Gitee](https://gitee.com/lingdaai/dsh-plugin-vault)（访问更快，内容与主干同源）
 
 
 > **配置快照与回滚**（代号「机库 / Hangar」）：改 profile 前用一条命令「照相」，改坏了之后一条命令退回上一版。
