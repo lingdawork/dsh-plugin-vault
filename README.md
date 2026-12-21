@@ -5,7 +5,7 @@
 > 单机五件一次装齐（空港/账本/航油/黑匣子/机库）：`dsh plugin --profile web add @lingda-ai/dsh-plugin-skyport-kit`；塔台与链路单独装。
 > **能力边界**：单机自足；集中备份需 Hub。
 >
-> 同套件：[账本](https://github.com/lingda-ai/dsh-plugin-ledger) · [航油](https://github.com/lingda-ai/dsh-plugin-quota) · [黑匣子](https://github.com/lingda-ai/dsh-plugin-replay) · [塔台](https://github.com/lingda-ai/dsh-plugin-tower) · [链路](https://github.com/lingda-ai/dsh-plugin-hublink) · [机库](https://github.com/lingda-ai/dsh-plugin-vault) · [空港](https://github.com/lingda-ai/dsh-plugin-skyport)
+> 同套件：[账本](https://github.com/lingdawork/dsh-plugin-ledger) · [航油](https://github.com/lingdawork/dsh-plugin-quota) · [黑匣子](https://github.com/lingdawork/dsh-plugin-replay) · [塔台](https://github.com/lingdawork/dsh-plugin-tower) · [链路](https://github.com/lingdawork/dsh-plugin-hublink) · [机库](https://github.com/lingdawork/dsh-plugin-vault) · [空港](https://github.com/lingdawork/dsh-plugin-skyport)
 >
 > *Suite: cost, budget, replay, watch, audit relay, rollback and one overview pane — one price table, one audit trail. Works standalone on one machine; cross-machine aggregation and central policy require the Hub console (via `hublink`).*
 
@@ -15,6 +15,8 @@
 This project authorizes DSH Plugin (https://dsh-plugin.org/) to list this repository and display its plugin information.
 
 分类 / Category：开发与运维（`dev`）
+
+> 仓库已迁至 `github.com/lingdawork/dsh-plugin-vault`。npm 包作用域暂仍为 `@lingda-ai/*`（已发布版本可继续安装），迁到 `@lingdawork/*` 后本行会更新。
 
 > 安装包：`@lingda-ai/dsh-plugin-vault`
 > 发版归属：本仓是 npm 上 `@lingda-ai/dsh-plugin-vault` 的归属仓库，也是本包的源码主仓；开发、Issue 与 PR、发版都在本仓进行（2026-12-18 起，合仓仅保留元包与旧快照）。
